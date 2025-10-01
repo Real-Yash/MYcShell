@@ -1,0 +1,8 @@
+// Initial Shell Implementation
+#include <stdio.h>
+
+int main() {
+    printf("Custom C Shell - Initial Version\n");
+    printf("Not yet implemented\n");
+    return 0;
+}

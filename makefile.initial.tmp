@@ -1,0 +1,19 @@
+# Custom C Shell Makefile - Initial Version
+CC = gcc
+CFLAGS = -g -Wall
+
+# Default target
+all: shell
+
+# Build the shell
+shell: main.c
+	$(CC) $(CFLAGS) -o shell main.c
+
+# Clean target
+.PHONY: clean
+clean:
+	rm -f shell *.o
+
+# Run the shell
+run: shell
+	./shell
