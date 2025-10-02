@@ -1,0 +1,28 @@
+# Custom C Shell Makefile - Basic Version
+
+# Compiler and flags
+CC = gcc
+CFLAGS = -g -Wall
+
+# Source files
+SRCS = main.c extrafns.c
+
+# Output binary
+TARGET = shell
+
+# Default target
+all: $(TARGET)
+
+# Build the shell
+$(TARGET): $(SRCS) headers.h
+	$(CC) $(CFLAGS) -o $(TARGET) $(SRCS)
+
+# Clean target
+.PHONY: clean
+clean:
+	rm -f $(TARGET) *.o a.out
+
+# Run the shell
+run: $(TARGET)
+	./$(TARGET)
+
