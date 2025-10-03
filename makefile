@@ -1,11 +1,11 @@
-# Custom C Shell Makefile - Basic Version
+# Custom C Shell Makefile - Enhanced Version
 
 # Compiler and flags
 CC = gcc
 CFLAGS = -g -Wall
 
 # Source files
-SRCS = main.c extrafns.c
+SRCS = main.c extrafns.c prompt.c ioredirection_pipe.c
 
 # Output binary
 TARGET = shell
