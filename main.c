@@ -1,6 +1,9 @@
 #include "headers.h"
 #include "prompt.h"
 #include "ioredirection_pipe.h"
+#include "peek.h"
+#include "warp.h"
+#include "queue.h"
 
 // Global variables
 char path[1024];
@@ -88,8 +91,15 @@ int main() {
                     close(save_stdout);
                 }
             } else {
-                // Execute regular command
-                system(input);
+                // Check for our custom commands
+                if(strncmp(input, "peek", 4) == 0) {
+                    peek(input, prevdir, homedir);
+                } else if(strncmp(input, "warp", 4) == 0) {
+                    warp(input, prevdir, homedir);
+                } else {
+                    // Execute regular command
+                    system(input);
+                }
             }
         }
     }
