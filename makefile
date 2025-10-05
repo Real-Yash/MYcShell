@@ -5,7 +5,7 @@ CC = gcc
 CFLAGS = -g -Wall
 
 # Source files
-SRCS = main.c extrafns.c prompt.c ioredirection_pipe.c peek.c warp.c queue.c
+SRCS = main.c extrafns.c prompt.c ioredirection_pipe.c peek.c warp.c queue.c seek.c proclore.c
 
 # Output binary
 TARGET = shell

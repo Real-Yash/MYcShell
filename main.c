@@ -4,6 +4,8 @@
 #include "peek.h"
 #include "warp.h"
 #include "queue.h"
+#include "seek.h"
+#include "proclore.h"
 
 // Global variables
 char path[1024];
@@ -96,6 +98,10 @@ int main() {
                     peek(input, prevdir, homedir);
                 } else if(strncmp(input, "warp", 4) == 0) {
                     warp(input, prevdir, homedir);
+                } else if(strncmp(input, "seek", 4) == 0) {
+                    seek(input, prevdir, homedir);
+                } else if(strncmp(input, "proclore", 8) == 0) {
+                    proclore(input);
                 } else {
                     // Execute regular command
                     system(input);
